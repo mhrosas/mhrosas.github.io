@@ -52,7 +52,7 @@ My publications and preprints.
 
 1. Non-intersecting Paths and the Determinant of the Distance Matrix of a Tree, (2024)
     > with Emmanuel Briand, Luis Esquivias-Quintero, Álvaro Gutiérrez, and Adrián Lillo.\
-    > To appear at Forum of Mathematics, Sigma, 2026+\
+    > [Forum of Mathematics, Sigma](https://www.cambridge.org/core/journals/forum-of-mathematics-sigma/article/nonintersecting-paths-and-the-determinant-of-the-distance-matrix-of-a-tree/70747AD6C012C7EFB36CCD208A6C1FFB), 2026.\
     > Full version: [Arxiv](https://arxiv.org/abs/2407.01227) \
     > Extended abstract: [SLC](https://www.mat.univie.ac.at/~slc/wpapers/FPSAC2024/FPSAC2024) \
     > Work presented at [FPSAC'24: Bochum (Germany)](https://fpsac.org/confs/fpsac-2024/).
